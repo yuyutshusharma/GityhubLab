@@ -1,1 +1,2 @@
 hello world from branch1
+I added random from branch2
